@@ -16,10 +16,11 @@ public class app{
         String add = inp.nextLine();
 
     inp.close();
-    
+
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
         System.out.println("Address: " + add);
 
+        
     }
 }
